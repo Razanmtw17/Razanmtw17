@@ -17,6 +17,8 @@ I built this Arabic dashboard to help track outputs planned for launch across al
 **Python · Pandas · JavaScript · Excel**  
 [Try the live demo](https://razanmtw17.github.io/razan-data-portfolio/dashboard/index.html) · [Read the case study](https://razanmtw17.github.io/razan-data-portfolio/#dashboard) · [Browse the source](https://github.com/Razanmtw17/Project-Outputs-Dashboard)
 
+**Excel edition** · [Download the workbook](https://github.com/Razanmtw17/Project-Outputs-Dashboard/blob/main/assets/synthetic_regional_dashboard.xlsx?raw=true) · [Preview the Excel dashboard](https://github.com/Razanmtw17/Project-Outputs-Dashboard/blob/main/assets/excel_dashboard_preview.png)
+
 ### 🩺 Healthcare Analytics Capstone
 
 **Graduate Development Program · Academic phase · Three-person team**
