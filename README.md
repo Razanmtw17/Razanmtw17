@@ -1,19 +1,36 @@
-# Hi, I’m Razan Altowairqi
+<h1 align="center">Hi, I’m Razan Altowairqi 👋</h1>
 
-I work on data analysis and software projects, from notebooks and dashboards to web applications. I’m interested in automating repetitive tasks and learning how software interacts with hardware through Arduino.
+<p align="center"><strong>Data Analytics · Python Automation · Software Development</strong></p>
 
-## Selected projects
+<p align="center"><a href="https://razanmtw17.github.io/razan-data-portfolio/"><strong>Explore my portfolio ↗</strong></a> &nbsp;·&nbsp; <a href="https://razanmtw17.github.io/razan-data-portfolio/dashboard/index.html">Try the live dashboard ↗</a></p>
 
-| Project | What you’ll find |
+I design interactive reports and build tools for everyday workflows, from exploring regional performance data to processing PDF documents on the desktop.
+
+## ✨ Featured projects
+
+### 📊 Nationwide Project Outputs Dashboard
+
+<a href="https://razanmtw17.github.io/razan-data-portfolio/dashboard/index.html"><img src="https://razanmtw17.github.io/razan-data-portfolio/assets/dashboard_preview.png" alt="Preview of the Nationwide Project Outputs Dashboard" width="760"></a>
+
+An Arabic reporting dashboard for tracking approved and completed outputs across 13 Saudi regions, with filters for tracks and entities and views for KPIs and timelines. The portfolio demo uses synthetic data.
+
+**Python · Pandas · JavaScript · Excel**  
+[Live demo](https://razanmtw17.github.io/razan-data-portfolio/dashboard/index.html) · [Source repository](https://github.com/Razanmtw17/Project-Outputs-Dashboard) · [Portfolio case study](https://razanmtw17.github.io/razan-data-portfolio/#dashboard)
+
+### 🐍 Document Toolkit
+
+<a href="https://razanmtw17.github.io/razan-data-portfolio/#automation"><img src="https://razanmtw17.github.io/razan-data-portfolio/assets/document_toolkit_v1_real.webp" alt="Document Toolkit desktop app with PDF page previews and watermark controls" width="760"></a>
+
+A Python desktop application for merging and extracting PDF pages, applying watermarks, and converting PDF pages into PowerPoint slides. Document processing runs locally.
+
+**Python · Tkinter · PyMuPDF · python-pptx**  
+[Project and screenshot](https://razanmtw17.github.io/razan-data-portfolio/#automation)
+
+## 🔎 More work
+
+| Project | Focus |
 | --- | --- |
-| [Data Portfolio](https://github.com/Razanmtw17/razan-data-portfolio) | My data portfolio site. |
-| [Dashboard](https://github.com/Razanmtw17/dashboard) · [Capstone](https://github.com/Razanmtw17/GDP6_CAPSTONE) | Notebook-based project work. |
-| [E-commerce Backend](https://github.com/Razanmtw17/Backend-ASAP.NET) | A C# backend project with a product catalog, order workflows, and automatic cart subtotal and rating calculations. |
-| [React Coursework](https://github.com/Razanmtw17/SDA-ONLINE-REACT) | JavaScript and React practice through an e-commerce assignment. |
-| [Arduino Learning Journey](https://github.com/Razanmtw17/Arduino-Learning-Journey) | Learning projects covering digital outputs, button input, LCDs, and counters. |
-
-## Tools and interests
-
-- **Data analysis and reporting** — Jupyter notebooks and dashboards
-- **Software development** — C#, JavaScript, React, and Git
-- **Automation** — Application logic for calculations and state changes, plus Arduino practice with timed and input-driven behavior
+| [Power BI portfolio](https://razanmtw17.github.io/razan-data-portfolio/#powerbi) | Interactive reporting and data visualization |
+| [Healthcare analytics capstone](https://github.com/Razanmtw17/GDP6_CAPSTONE) | Notebook-based analysis of healthcare indicators and expenditure |
+| [E-commerce backend](https://github.com/Razanmtw17/Backend-ASAP.NET) | C# application logic for products, orders, and cart calculations |
+| [Arduino Learning Journey](https://github.com/Razanmtw17/Arduino-Learning-Journey) | Hands-on practice with LEDs, buttons, LCDs, and counters |
