@@ -33,4 +33,5 @@ A Python desktop application for merging and extracting PDF pages, applying wate
 | [Power BI portfolio](https://razanmtw17.github.io/razan-data-portfolio/#powerbi) | Interactive reporting and data visualization |
 | [Healthcare analytics capstone](https://github.com/Razanmtw17/GDP6_CAPSTONE) | Notebook-based analysis of healthcare indicators and expenditure |
 | [E-commerce backend](https://github.com/Razanmtw17/Backend-ASAP.NET) | C# application logic for products, orders, and cart calculations |
+| [RSA Encryption Demo](https://github.com/Razanmtw17/Encryption-RSA) | Educational JavaScript demo of RSA encryption and decryption in the browser |
 | [Arduino Learning Journey](https://github.com/Razanmtw17/Arduino-Learning-Journey) | Hands-on practice with LEDs, buttons, LCDs, and counters |
