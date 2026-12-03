@@ -1,17 +1,13 @@
-<h1 align="center">Razan Altowairqi</h1>
+<a href="https://razanmtw17.github.io/razan-data-portfolio/"><img src="assets/profile-banner.svg" alt="Razan Altowairqi — Data Analytics, Python Automation, Software Development" width="900"></a>
 
-<p align="center"><strong>Data Analytics · Python Automation · Software Development</strong></p>
+## Hi, I’m Razan 👋
 
-<p align="center">
-  <a href="https://razanmtw17.github.io/razan-data-portfolio/"><strong>View my portfolio ↗</strong></a>
-</p>
+I like work that starts with a practical question. **What’s on track? What needs a closer look? What could we stop doing by hand?** I build dashboards for the first two and Python tools for the third.
 
----
+| What I do | Tools I use |
+| --- | --- |
+| Explore data and build interactive reports | Python, Pandas, Jupyter, Power BI, Excel |
+| Automate PDF and PowerPoint workflows | Python, Tkinter, PyMuPDF, python-pptx |
+| Build web and backend applications | JavaScript, React, C# |
 
-I build interactive reports that make it easier to track progress, explore trends, and answer questions about data. I also build Python tools that simplify recurring document tasks.
-
-## What I work with
-
-- **Data analysis and reporting** · Python, Pandas, Jupyter, Power BI, and Excel
-- **Desktop automation** · Tkinter, PyMuPDF, and python-pptx
-- **Software development** · C#, JavaScript, and React
+**[Explore my portfolio ↗](https://razanmtw17.github.io/razan-data-portfolio/)** · Case studies, screenshots, and interactive demos.

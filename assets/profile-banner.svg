@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-labelledby="title">
+  <title id="title">Razan Altowairqi — Data analytics, Python automation, software development</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#112e42"/>
+      <stop offset="1" stop-color="#184c50"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#b6dbd5" opacity=".28"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="230" rx="20" fill="url(#background)"/>
+  <rect x="647" y="26" width="214" height="178" rx="12" fill="url(#dots)"/>
+  <path d="M660 173H849M674 48V173" stroke="#a7c9c8" stroke-width="1.5" opacity=".5"/>
+  <path d="M674 147 708 134 740 145 772 106 802 113 838 70" fill="none" stroke="#9be2c5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="838" cy="70" r="7" fill="#f5c481"/>
+  <rect x="43" y="55" width="43" height="4" rx="2" fill="#f5c481"/>
+  <text x="43" y="115" fill="#fff" font-family="system-ui, sans-serif" font-size="49" font-weight="700">Razan Altowairqi</text>
+  <text x="45" y="153" fill="#c4ebe1" font-family="system-ui, sans-serif" font-size="20" font-weight="500">Data Analytics · Python Automation · Software Development</text>
+</svg>
